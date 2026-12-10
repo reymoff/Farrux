@@ -17,9 +17,10 @@ description: Единый скилл для монтажа и создания �
 | Объясняющий ролик, инфографика, графики, нижние трети, титры, кинетическая типографика, B-roll к говорящей голове, промо репозитория | motion-skills | `motion-explainer-video`, `motion-animated-infographic`, `motion-chart-animation`, `motion-lower-thirds`, `motion-talking-head-b-roll`, `motion-repo-launch-video`, `motion-remotion-video`, `motion-javascript-animation`, `motion-animation-principles`, `motion-motion-art-direction` |
 | 3D-сцена, WebGL/WebGPU, шейдеры, постобработка | threejs-skills | `threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-shaders`, `threejs-postprocessing`, `threejs-animation`, `threejs-react-three-fiber` и др. |
 | Перенести движение камеры из референса на новый ИИ-клип | MotionClone | `~/video-tools/MotionClone` (нужна GPU, на обычном ноуте не пойдёт) |
+| Собрать видео целиком из HTML и отрендерить в MP4, отредактировать готовое, переделать чужой ролик | HyperFrames (heygen-com/hyperframes) | `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `reverse-any-video`, `remotion-to-hyperframes`, `slideshow`, `media-use`, `style-sampling`, `figma` |
 | Найти ещё инструмент под нестандартную задачу | каталог | `~/video-tools/awesome-claude-video-skills/README.md` (652 репо, с оценкой безопасности) |
 
-Уже были раньше, подключай по задаче: `karapro-remotion` (бренд KaraPro), `hyperframes`, `remotion-best-practices`, `video-use`, `radar` (разбор чужих роликов).
+Уже были раньше, подключай по задаче: `karapro-remotion` (бренд KaraPro), `remotion-best-practices`, `video-use`, `radar` (разбор чужих роликов).
 
 ## Сборка ролика целиком (типовой порядок)
 

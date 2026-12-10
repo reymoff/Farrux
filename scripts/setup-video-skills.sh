@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Ставит 7 видео-репозиториев с GitHub (версии зафиксированы по коммиту) и единый скилл video-studio.
+# Ставит 8 видео-репозиториев с GitHub (версии зафиксированы по коммиту) и единый скилл video-studio.
 # Запуск: bash scripts/setup-video-skills.sh [--deps]   (--deps ставит тяжёлое для shorts: whisper, torch, mediapipe)
 # Повторный запуск безопасен.
 set -eu
@@ -37,6 +37,9 @@ fetch zhuyansen/awesome-claude-video-skills 4244ef42ebe2a8e0c876eb2f80e19c772866
 
 fetch LPengYang/MotionClone 8b3d937f005a90c2950c2ec96332fa5c34190c70 MotionClone &&
   copy "$W/MotionClone" "$T/MotionClone" .git generated_videos reference_videos __assets__ condition_images
+
+fetch heygen-com/hyperframes 0582d14217dd18dde02a66a3194a6649e0997f99 hyperframes &&
+  for d in "$W"/hyperframes/skills/*/; do copy "$d" "$S/$(basename "$d")"; done
 
 # единый скилл
 copy "$HERE/.claude/skills/video-studio" "$S/video-studio"
