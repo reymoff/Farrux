@@ -13,6 +13,8 @@
 | 7 | [frontend-design](https://github.com/anthropics/claude-plugins-official) | выразительные кадры и страницы | плагин |
 | 8 | [Replica](https://github.com/Jakeschincariol/replica-skill) | клон приложения за 11 этапов, clean room | скиллы `replica-*` в `.claude/skills`, MIT |
 | 9 | scout | ищет и ставит готовые скиллы, плагины, коннекторы | скилл `.claude/skills/scout` |
+| 10 | turoperator-uz | турэксперт для граждан Узбекистана: безвиз и виза по прилёту, билеты, отели, экскурсии, расчёт, КП | скилл `.claude/skills/turoperator-uz` |
+| 11 | [travel-search-ru](https://github.com/MissiaL/travel-search-ru) | живой поиск туров, отелей, рейсов, экскурсий (сервис mcp.botclaw.ru) | скилл, MIT |
 
 Скиллы из `.claude/skills` скрипт линкует в `~/.claude/skills`, поэтому они работают в любой папке на компьютере. В чате Claude (телефон, веб) те же `replica` и `tool-scout` сохранены в аккаунте.
 
