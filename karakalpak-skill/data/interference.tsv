@@ -1,0 +1,395 @@
+# qate	til	durıs	action	eskertiw
+# --- Подтверждённые правила (Слой 1в). Стоят первыми, поэтому главнее правил ниже ---
+arzanlatıw	own	shegirme	fix	скидка = shegirme
+arzanlatıw*	own	shegirme	warn	скидка = shegirme, суффикс по гармонии
+skidka	own	shegirme	fix	скидка = shegirme
+skidka*	own	shegirme	warn	скидка = shegirme, суффикс по гармонии
+shógirme	own	shegirme	warn	shógirme это шапка; скидка = shegirme
+jeńillik	own	shegirme	warn	если речь о скидке, то shegirme
+tegin	own	biypul	fix	бесплатно = biypul (носитель, 2026-12-06)
+so'm	own	swm	fix	валюта = swm
+so‘m	own	swm	fix	валюта = swm
+soʻm	own	swm	fix	валюта = swm
+sum	own	swm	warn	после цены валюта = swm; sum это хитрый
+som	own	swm	warn	после цены валюта = swm
+úshin	kaz	ushın	fix
+nemese	kaz	yamasa	fix
+qazir	kaz	házir	fix
+qate	kaz	qáte	fix
+kób	kaz	kóp	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
+dúken	kaz	dúkan	fix
+qızmet	kaz	xızmet	fix
+surap	kaz	sorap	fix
+taratıw	kaz	tarqatıw	warn	sabaqlıqta bar; iyesi tekseredi
+kezdesiw	kaz	ushırasıw	fix
+jaylı	kaz	haqqında	warn	KK-da «qolaylı» mánisi bar; «haqqında» mánisinde iyesi dúzetken
+osı	kaz	usı	fix
+dúysembi	kaz	dúyshembi	fix
+seysenbi	kaz	siyshembi	fix
+sársenbi	kaz	sárshembi	fix
+beysenbi	kaz	piyshembi	fix
+jeksenbi	kaz	ekshembi	fix
+senbi	kaz	shembi	fix
+russha	kaz	orıssha	fix	iyesiniń sheshimi: orıssha
+lekin	kaz	biraq	warn	sózlikte bar, biraq iyesi «biraq» dı qáleydi
+ertalab	uzb	azanda	fix
+ertalap	uzb	azanda	fix
+ertalabki	uzb	azanǵı	fix
+uchun	uzb	ushın	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
+bilan	uzb	menen	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
+yaxshi	uzb	jaqsı	fix
+kerak	uzb	kerek	fix
+faol	uzb	aktiv	fix
+faollik	uzb	aktivlik	fix
+raqobat*	uzb	básekilik	fix
+narx	uzb	baha	fix
+xato	uzb	qáte	fix
+eslatma	uzb	eske salıw	fix
+eslatpa	uzb	eske salıw	fix
+için	tur	ushın	fix
+değil	tur	emes	fix
+şimdi	tur	házir	fix
+bugün	tur	búgin	fix
+teşekkür*	tur	raxmet	fix
+evet	tur	awa	fix
+nasıl	tur	qalay	fix
+üchün	kir	ushın	fix
+bügün	kir	búgin	fix
+jakshı	kir	jaqsı	fix
+kandai	kir	qanday	fix
+bugin	kaz	búgin	fix	iyesiniń dúzetiwi; sózlik/kitap ushırasıwı — shawqım
+úchún	kir	ushın	fix
+búgún	kir	búgin	warn	sabaqlıqta bar
+jaqshı	kir	jaqsı	fix
+oqushı	kaz	oqıwshı	fix
+jazushı	kaz	jazıwshı	fix
+muǵalim	kaz	muǵallim	fix
+raqmet	kaz	raxmet	fix
+suıq	kaz	suwıq	warn	sózlikte bar; iyesi tekseredi
+apta	kaz	hápte	fix
+kóktem	kaz	báhár	fix
+qańtar	kaz	yanvar	warn	iyesiniń sheshimi: tek eskertiw
+aqpan	kaz	fevral	warn	iyesiniń sheshimi: tek eskertiw
+mamır	kaz	may	warn	iyesiniń sheshimi: tek eskertiw
+mausım	kaz	iyun	warn	iyesiniń sheshimi: tek eskertiw
+mawsım	kaz	iyun	warn	iyesiniń sheshimi: tek eskertiw
+qırkúyek	kaz	sentyabr	warn	iyesiniń sheshimi: tek eskertiw
+shilde	kaz	iyul	warn	iyesiniń sheshimi: tek eskertiw
+jeltoqsan	kaz	dekabr	warn	iyesiniń sheshimi: tek eskertiw
+sizder	kaz	sizler	fix
+bizder	kaz	bizler	fix
+jiyırma	kaz	jigirma	fix
+elu	kaz	eliw	fix
+arqılı	kaz	arqalı	fix
+sekildi	kaz	sıyaqlı	fix
+suraq	kaz	soraw	fix
+otbası	kaz	shańaraq	fix
+keyde	kaz	geyde	fix
+árbir	kaz	hárbir	fix
+árkim	kaz	hárkim	fix
+búkil	kaz	pútkil	fix
+ǵımarat	kaz	imarat	fix
+ǵalım	kaz	alım	fix
+ǵasır	kaz	ásir	fix
+ádebiet	kaz	ádebiyat	fix
+mádeniet	kaz	mádeniyat	fix
+memleket	kaz	mámleket	warn	sózlikte bar; iyesi tekseredi
+úkimet	kaz	húkimet	fix
+jumırtqa	kaz	máyek	fix
+sondıqtan	kaz	sonlıqtan	fix
+dostıq	kaz	doslıq	fix
+odan	kaz	onnan	warn	sózlikte I.Yusupov qosıǵında bar; sabaqlıqta tek onnan
+budan	kaz	bunnan	fix
+mınau	kaz	mınaw	fix
+anau	kaz	anaw	fix
+osılay	kaz	usılay	fix
+osınday	kaz	usınday	fix
+osında	kaz	usında	fix
+osınıń	kaz	usınıń	fix
+jayında	kaz	haqqında	warn	sabaqlıqta tirkewish retinde bar; iyesi «haqqında» nı qáleydi
+eseptew	kaz	esaplaw	fix
+esaptaw	kaz	esaplaw	fix
+tirkelmegen	kaz	aǵza bolmaǵan / qosılmaǵan	warn
+tirkelgen	kaz	aǵza bolǵan / qosılǵan	warn	qaraqalpaqta da bar; social tarmaqta «aǵza bolǵan», «qosılıp qoyıń» tábiyiy (iyesiniń sheshimi)
+emas	uzb	emes	fix
+nima	uzb	ne	fix
+qachon	uzb	qashan	fix
+qayerda	uzb	qayda	fix
+nega	uzb	nege	fix
+hozir	uzb	házir	fix
+bugun	uzb	búgin	fix
+ertaga	uzb	erteń	fix
+kecha	uzb	keshe	fix
+yil	uzb	jıl	fix
+hafta	uzb	hápte	fix
+soat	uzb	saat	fix
+yomon	uzb	jaman	fix
+katta	uzb	úlken	warn	sabaqlıqta dialekt salıstırıwında bar
+kichik	uzb	kishi	fix
+rahmat	uzb	raxmet	fix
+xayr	uzb	xosh	fix
+ular	uzb	olar	fix
+kabi	uzb	sıyaqlı	fix
+oldin	uzb	aldın	fix
+hamma	uzb	hámme	fix
+ikki	uzb	eki	fix
+uch	uzb	úsh	fix
+olti	uzb	altı	fix
+yetti	uzb	jeti	fix
+sakkiz	uzb	segiz	fix
+yigirma	uzb	jigirma	fix
+qirq	uzb	qırq	fix
+oltmish	uzb	alpıs	fix
+yetmish	uzb	jetpis	fix
+sakson	uzb	seksen	fix
+ming	uzb	mıń	fix
+kelajak	uzb	keleshek	fix
+maktab	uzb	mektep	warn	sabaqlıqta ózbekshe tekstte bar
+talaba	uzb	student	fix
+daftar	uzb	dápter	fix
+xalq	uzb	xalıq	warn	sabaqlıqta ózbekshe gimn tekstinde bar
+vatan	uzb	watan	fix
+davlat	uzb	mámleket	warn	sabaqlıqta ózbekshe gimn tekstinde bar
+hukumat	uzb	húkimet	fix
+qonun	uzb	nızam	warn	sabaqlıqta at ishinde bar («Al-Qonun»)
+jamiyat	uzb	jámiyet	fix
+madaniyat	uzb	mádeniyat	fix
+adabiyot	uzb	ádebiyat	fix
+tarix	uzb	tariyx	warn	sabaqlıqta kitap atında bar
+tabiat	uzb	tábiyat	fix
+dunyo	uzb	dúnya	fix
+hayot	uzb	ómir	fix
+inson	uzb	insan	fix
+odam	uzb	adam	fix
+ona	uzb	ana	warn	sabaqlıqta ózbekshe atamada bar
+aka	uzb	aǵa	fix
+uka	uzb	úke	fix
+shahar	uzb	qala	fix
+qishloq	uzb	awıl	fix
+suv	uzb	suw	fix
+choy	uzb	shay	fix
+hisobot	uzb	esabat	fix
+malumot	uzb	maǵlıwmat	fix
+ishonch	uzb	isenim	fix
+yordam	uzb	járdem	fix
+muhim	uzb	áhmiyetli	fix
+qiziq	uzb	qızıq	fix
+yangi	uzb	jańa	fix
+birinchi	uzb	birinshi	fix
+ikkinchi	uzb	ekinshi	fix
+oxirgi	uzb	sońǵı	fix
+qancha	uzb	qansha	fix
+nechta	uzb	neshe	fix
+eng	uzb	eń	fix
+kop	uzb	kóp	fix
+ammo	uzb	biraq	fix
+yoki	uzb	yamasa	fix
+kitob	uzb	kitap	warn	sabaqlıqta kitap atında bar
+salom	uzb	sálem	warn	sabaqlıqta firma atında bar
+ama	tur	biraq	fix
+çok	tur	kóp	fix
+güzel	tur	sulıw	fix
+büyük	tur	úlken	fix
+küçük	tur	kishkene	fix
+yeni	tur	jańa	fix
+gün	tur	kún	fix
+yıl	tur	jıl	fix
+dün	tur	keshe	fix
+sonra	tur	keyin	fix
+önce	tur	aldın	fix
+burada	tur	bunda	fix
+nerede	tur	qayda	fix
+hangi	tur	qaysı	fix
+kaç	tur	neshe	fix
+hayır	tur	yaq	fix
+var	tur	bar	fix
+yok	tur	joq	fix
+şu	tur	usı	fix
+gibi	tur	sıyaqlı	fix
+kadar	tur	shekem	fix
+çünkü	tur	sebebi	fix
+eğer	tur	eger	fix
+çocuk	tur	bala	fix
+anne	tur	ana	fix
+kardeş	tur	tuwısqan	fix
+arkadaş	tur	dos	fix
+okul	tur	mektep	fix
+öğrenci	tur	oqıwshı	fix
+öğretmen	tur	muǵallim	fix
+defter	tur	dápter	fix
+kalem	tur	qálem	fix
+şehir	tur	qala	fix
+köy	tur	awıl	fix
+iş	tur	jumıs	fix
+kelime	tur	sóz	fix
+soru	tur	soraw	fix
+cevap	tur	juwap	fix
+kadın	tur	hayal	fix
+bilgi	tur	maǵlıwmat	fix
+haber	tur	xabar	fix
+önemli	tur	áhmiyetli	fix
+hızlı	tur	tez	fix
+yavaş	tur	ásten	fix
+sıcak	tur	ıssı	fix
+soğuk	tur	suwıq	fix
+beyaz	tur	aq	fix
+siyah	tur	qara	fix
+kırmızı	tur	qızıl	fix
+yeşil	tur	jasıl	fix
+mavi	tur	kók	fix
+iki	tur	eki	fix
+üç	tur	úsh	fix
+dört	tur	tórt	fix
+beş	tur	bes	fix
+yedi	tur	jeti	fix
+sekiz	tur	segiz	fix
+dokuz	tur	toǵız	fix
+yirmi	tur	jigirma	fix
+otuz	tur	otız	fix
+yüz	tur	júz	fix
+merhaba	tur	sálem	warn	sabaqlıqta túrkshe mısal retinde bar
+yerde	tur	jerde	warn	sózlikte bar; iyesi «jerde» ni qáleydi
+tükenip	tur	tawsılıp	fix
+ortalama	tur	ortasha	fix
+ve	tur	hám	warn	sabaqlıqta hárip atı retinde bar (Vv – ve)
+emne	kir	ne	fix
+kachan	kir	qashan	fix
+siler	kir	sizler	warn	sizler yamasa senler bolıwı múmkin; «senler» sózlikte joq
+ushul	kir	usı	fix
+oshol	kir	sol	fix
+birok	kir	biraq	fix
+choń	kir	úlken	fix
+kichine	kir	kishkene	fix
+jańı	kir	jańa	fix
+kechee	kir	keshe	fix
+abdan	kir	júdá	fix
+ótó	kir	óte / dım	warn
+raxmat	kir	raxmet	fix
+ıraxmat	kir	raxmet	fix
+ooba	kir	awa	fix
+okuwchu	kir	oqıwshı	fix
+mugalim	kir	muǵallim	fix
+kitep	kir	kitap	fix
+suroo	kir	soraw	fix
+joop	kir	juwap	fix
+jumush	kir	jumıs	fix
+shaar	kir	qala	fix
+akcha	kir	aqsha	fix
+baa	kir	baha	fix
+úch	kir	úsh	fix
+toguz	kir	toǵız	fix
+jıyırma	kir	jigirma	fix
+elúú	kir	eliw	fix
+altımısh	kir	alpıs	fix
+jetimish	kir	jetpis	fix
+tokson	kir	toqsan	fix
+miń	kir	mıń	fix
+azır	kir	házir	fix
+mamleket	kir	mámleket	fix
+ókmót	kir	húkimet	fix
+mıyzam	kir	nızam	fix
+koom	kir	jámiyet	fix
+tarıx	kir	tariyx	fix
+jashoo	kir	ómir	fix
+dúynó	kir	dúnya	fix
+bardık	kir	barlıq	fix
+jashıl	kir	jasıl	fix
+dagı	kir	taǵı	fix
+kızmat	kir	xızmet	fix
+kanday	kir	qanday	warn	sózlikte bar (k/q aralasqan forma)
+kayda	kir	qayda	warn	sózlikte bar (k/q aralasqan forma)
+jok	kir	joq	warn	sózlikte bar (k/q aralasqan forma)
+kitaptar	kaz	kitaplar	fix
+qızdar	kaz	qızlar	fix
+gúlder	kaz	gúller	fix
+adamdar	kaz	adamlar	fix
+sózder	kaz	sózler	fix
+kúnder	kaz	kúnler	fix
+jıldar	kaz	jıllar	fix
+mektepter	kaz	mektepler	fix
+oqu	kaz	oqıw	fix
+jazu	kaz	jazıw	fix
+bilu	kaz	biliw	fix
+kelu	kaz	keliw	fix
+baru	kaz	barıw	fix
+alu	kaz	alıw	fix
+isteu	kaz	islew	fix
+sóyleu	kaz	sóylew	fix
+baramın	kaz	baraman	fix
+bilemin	kaz	bilemen	fix
+isteymin	kaz	isleymen	fix
+aytamın	kaz	aytaman	fix
+jazamın	kaz	jazaman	fix
+barasıń	kaz	barasań	fix
+bilesiń	kaz	bileseń	fix
+istep	kaz	islep	fix
+isteydi	kaz	isleydi	fix
+jatırmın	kaz	atırman	warn	jatır — KK-da tolıq feyil; tek kómekshi feyil bolsa atır
+jatırsıń	kaz	atırsań	warn	jatır — KK-da tolıq feyil; tek kómekshi feyil bolsa atır
+isleydiǵin	kaz	isleytuǵın	fix
+ósetin	kaz	ósetuǵın	fix
+keletin	kaz	keletuǵın	fix
+baratın	kaz	baratuǵın	fix
+jazatın	kaz	jazatuǵın	fix
+bolatın	kaz	bolatuǵın	fix
+isteytin	kaz	isleytuǵın	fix
+aytatın	kaz	aytatuǵın	fix
+ishlaydi	uzb	isleydi	fix
+ishladi	uzb	isledi	fix
+qiladi	uzb	qıladı	fix
+qildi	uzb	qıldı	fix
+sotish	uzb	satıw	fix
+sotib	uzb	satıp	fix
+olish	uzb	alıw	fix
+berish	uzb	beriw	fix
+yozish	uzb	jazıw	fix
+ishlash	uzb	islew	fix
+ishlayapti	uzb	islep atır	fix
+qilyapti	uzb	qılıp atır	fix
+kelyapti	uzb	kelip atır	fix
+ketyapti	uzb	ketip atır	fix
+boryapti	uzb	barıp atır	fix
+yozyapti	uzb	jazıp atır	fix
+ishlamoqda	uzb	islep atır	fix
+bormoqda	uzb	barıp atır	fix
+kelmoqda	uzb	kelip atır	fix
+geliyor	tur	kelip atır	fix
+gidiyor	tur	barıp atır	fix
+yapıyor	tur	islep atır	fix
+okuyor	tur	oqıp atır	fix
+yazıyor	tur	jazıp atır	fix
+biliyor	tur	biledi	fix
+biliyorum	tur	bilemen	fix
+geliyorum	tur	kiyatırman	warn
+gelmek	tur	keliw	fix
+gitmek	tur	barıw	fix
+yapmak	tur	islew	fix
+okumak	tur	oqıw	fix
+yazmak	tur	jazıw	fix
+konuşmak	tur	sóylew	fix
+çalışmak	tur	islew	fix
+bolup	kir	bolıp	fix
+boldu	kir	boldı	fix
+kórúp	kir	kórip	fix
+bolot	kir	boladı	fix
+anın	kir	onıń	fix
+bizdin	kir	biziń	fix
+maga	kir	maǵan	fix
+saga	kir	saǵan	fix
+baldar	kir	balalar	fix
+ózúm	kir	ózim	fix
+kúlúp	kir	kúlip	fix
+túshúnúp	kir	túsinip	fix
+turdu	kir	turdı	fix
+okuw	kir	oqıw	fix
+jazuw	kir	jazıw	fix
+kelúú	kir	keliw	fix
+baruw	kir	barıw	fix
+menin	kir	meniń	warn	sózlikte bar
+senin	kir	seniń	warn	sózlikte bar
+auıl	kaz	awıl	fix
+jauap	kaz	juwap	fix
+dauıs	kaz	dawıs	fix
+sauda	kaz	sawda	fix
+tau	kaz	taw	fix
+ushin	kaz	ushın	warn	sabaqlıqta bas háripli atamada bar (USHIN)

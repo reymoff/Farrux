@@ -1,0 +1,36 @@
+# Iyesi tastıyıqlaǵan sózler (sózlikte joq yamasa basqa formada bar). Hár qatarda bir sóz; # — kommentariy.
+# Derek: Iyesiniń kestesi, 2026-12-02 — ay atları (Q-06-020)
+# rásmiy ay atları
+yanvar
+fevral
+mart
+aprel
+may
+iyun
+iyul
+avgust
+sentyabr
+oktyabr
+noyabr
+dekabr
+# dástúriy ay atları (iyesiniń forması + sózlik variantı)
+dáliw
+hút
+hamal
+sáwir
+jawza
+saratan
+áset
+háset
+súnbile
+súmbile
+miyzan
+aqırap
+axrap
+qawıs
+jeddi
+# Носитель языка (Слой 1в), 2026-12-06
+shegirme
+swm
+biypul
+lavash
